@@ -10,3 +10,4 @@ Focus Areas:
 - Defect Detection
 - Business Intelligence Dashboards
 - AI-Assisted Insights
+Dashboard Link : https://app.powerbi.com/view?r=eyJrIjoiZDU0YWIzZTMtNDhkNS00MmUxLWI5ZGMtNGU0MTNhYmY1MDZkIiwidCI6IjM0YmQ4YmVkLTJhYzEtNDFhZS05ZjA4LTRlMGEzZjExNzA2YyJ9
